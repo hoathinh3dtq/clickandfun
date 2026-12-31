@@ -31,7 +31,7 @@ window.CLICKFUN_CONFIG = {
      2) Nhắn cho bot vừa tạo → mở https://api.telegram.org/bot<TOKEN>/getUpdates
         → đọc "chat":{"id":...} — đó là chatId */
   telegram: {
-    botToken: '',
-    chatId: ''
+    botToken: '8223730284:AAE_-ZbHgQHI--1TFIZkIkjwFHluvMBxBw4',
+    chatId: '5551685072'
   }
 };
