@@ -323,13 +323,14 @@
 .camera-frame__off strong { font-family: var(--font-display); font-weight: 800; font-size: 1.22rem; color: var(--plum-900); }
 .camera-frame__off p { max-width: 25rem; font-size: .87rem; line-height: 1.55; color: var(--plum-700); }
 
-.shots { display: flex; gap: 10px; margin-top: 13px; }
+.shots { display: flex; gap: 10px; margin-top: 13px; justify-content: center; }
 .shots__slot {
   position: relative;
   display: grid;
   place-items: center;
   flex: 1 1 0;
   min-width: 0;
+  max-width: 190px;
   aspect-ratio: 4 / 3;
   border: 1.5px dashed #F25FA9;
   border-radius: 12px;

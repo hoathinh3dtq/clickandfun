@@ -578,6 +578,27 @@
         }
       } catch (e) { /* share unavailable */ }
     }
+    maybeSendTelegram(blob);
+  }
+
+  /* ---------- Telegram auto-send (tuỳ chọn, xem CLICKFUN_CONFIG.telegram) ----------
+     Chụp/tạo xong frame → gửi PNG về Telegram cho quản lý. Fire-and-forget:
+     lỗi mạng hay thiếu config đều im lặng, không ảnh hưởng người chụp. */
+  var TG_FMT_LABEL = { strip: 'Dải 2×6 · 4 ảnh', single: 'Frame 4×6 · 1 ảnh', pair: 'Frame 4×6 · 2 ảnh' };
+  function maybeSendTelegram(blob) {
+    var cfg = window.CLICKFUN_CONFIG && window.CLICKFUN_CONFIG.telegram;
+    if (!cfg || !cfg.botToken || !cfg.chatId || !blob) return;
+    var name = ((el.name && el.name.value) || '').trim();
+    var caption = '📸 Click & Fun — ' + (TG_FMT_LABEL[state.format] || 'Photobooth') +
+      (name ? ' · ' + name : '') +
+      ' · ' + new Date().toLocaleString('vi-VN');
+    var fd = new FormData();
+    fd.append('chat_id', String(cfg.chatId));
+    fd.append('photo', blob, state.filename || 'click-fun-photobooth.png');
+    fd.append('caption', caption.slice(0, 1024));
+    fetch('https://api.telegram.org/bot' + cfg.botToken + '/sendPhoto', { method: 'POST', body: fd })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('telegram ' + r.status)); })
+      .catch(function () { /* offline / sai token — bỏ qua */ });
   }
 
   async function finishFromShots() {

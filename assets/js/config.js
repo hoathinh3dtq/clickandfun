@@ -23,5 +23,15 @@ window.CLICKFUN_CONFIG = {
   /* Mạng xã hội — để trống nếu chưa dùng, nút tương ứng sẽ tự ẩn */
   facebook: 'https://www.facebook.com/ClickandfunHi/',
   instagram: 'https://www.instagram.com/clickandfunhi',
-  tiktok: 'https://www.tiktok.com/@clickandfunhi'
+  tiktok: 'https://www.tiktok.com/@clickandfunhi',
+
+  /* Telegram nhận ảnh tự động: chụp xong, web gửi frame PNG về Telegram cho quản lý.
+     Để trống 2 ô dưới nếu chưa dùng. Cách lấy:
+     1) Nhắn tin cho @BotFather trên Telegram → gửi /newbot → nhận "bot token"
+     2) Nhắn cho bot vừa tạo → mở https://api.telegram.org/bot<TOKEN>/getUpdates
+        → đọc "chat":{"id":...} — đó là chatId */
+  telegram: {
+    botToken: '',
+    chatId: ''
+  }
 };
