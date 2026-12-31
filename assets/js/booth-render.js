@@ -39,18 +39,19 @@
   };
 
   var PAIR46 = {
-    W: 1080,
-    H: 720,
-    photoX: 44,
-    photoW: 484,
-    photoY: 186,
-    photoH: 420,
+    W: 720,
+    H: 1080,
+    photoX: 52,
+    photoW: 616,
+    photoY: 216,
+    photoH: 370,
     gap: 24,
-    headerLogoW: 72,
-    headerLogoY: 56,
-    nameY: 130,
-    dateY: 158,
-    brandY: 654
+    stack: true,
+    headerLogoW: 88,
+    headerLogoY: 72,
+    nameY: 158,
+    dateY: 190,
+    brandY: 1016
   };
 
   var DECOR_SINGLE = [
@@ -63,12 +64,12 @@
   ];
 
   var DECOR_PAIR = [
-    { t: 'heart', x: 58, y: 58, s: 20, c: 'decor' },
-    { t: 'sparkle', x: 1022, y: 64, r: 11, c: 'soft' },
-    { t: 'dot', x: 170, y: 30, r: 4, c: 'decor' },
-    { t: 'dot', x: 910, y: 32, r: 4, c: 'decor' },
-    { t: 'heart', x: 58, y: 648, s: 14, c: 'decor' },
-    { t: 'sparkle', x: 1022, y: 648, r: 9, c: 'soft' }
+    { t: 'heart', x: 64, y: 62, s: 22, c: 'decor' },
+    { t: 'sparkle', x: 656, y: 70, r: 12, c: 'soft' },
+    { t: 'dot', x: 150, y: 36, r: 4, c: 'decor' },
+    { t: 'dot', x: 570, y: 38, r: 4, c: 'decor' },
+    { t: 'heart', x: 92, y: 1006, s: 16, c: 'decor' },
+    { t: 'sparkle', x: 630, y: 1006, r: 10, c: 'soft' }
   ];
 
   /* ---------- 4×6 frames: shared renderer ---------- */
@@ -142,11 +143,11 @@
     ctx.fillText('LƯU GIỮ KỶ NIỆM  •  ' + formatDate(new Date()), cx, geo.dateY);
     setLetterSpacing(ctx, '0px');
 
-    /* photos: single big slot, or two side by side */
+    /* photos: single big slot, or stacked side by side / top-bottom */
     var count = geo.gap ? Math.max(2, photos.length) : 1;
     for (var i = 0; i < count; i++) {
-      var x = geo.gap ? geo.photoX + i * (geo.photoW + geo.gap) : geo.photoX;
-      var y = geo.photoY;
+      var x = geo.gap && !geo.stack ? geo.photoX + i * (geo.photoW + geo.gap) : geo.photoX;
+      var y = geo.gap ? geo.photoY + i * (geo.photoH + geo.gap) : geo.photoY;
 
       ctx.save();
       ctx.shadowColor = theme.frameShadow;

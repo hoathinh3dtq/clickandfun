@@ -536,7 +536,7 @@
       themeKey: state.theme,
       name: ((el.name && el.name.value) || '').trim().slice(0, 28),
       photos: state.shots.slice(0, shotCount()),
-      targetW: state.format === 'pair' ? 1080 : 720
+      targetW: 720
     };
     var strip = state.format === 'strip'
       ? await Render.renderStrip(opts)
@@ -749,7 +749,7 @@
   function renderTonePreviews(format) {
     var token = ++previewToken;
     var fmt = FORMATS[format] || FORMATS.strip;
-    var previewH = format === 'strip' ? 896 : (format === 'single' ? 396 : 176);
+    var previewH = format === 'strip' ? 896 : 396;
     (async function () {
       try {
         var imgs = await Render.loadSampleImages();
@@ -769,7 +769,6 @@
               : await Render.renderFrame46Pair(opts));
           canvas.width = 264;
           canvas.height = previewH;
-          canvas.classList.toggle('is-wide', format === 'pair');
           var ctx = canvas.getContext('2d');
           ctx.clearRect(0, 0, canvas.width, canvas.height);
           ctx.drawImage(frame, 0, 0, canvas.width, canvas.height);
