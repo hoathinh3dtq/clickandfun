@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# SEO: domain chính = clickandfun.web.app. Khi mua domain riêng, thay dòng Sitemap bên dưới
+Sitemap: https://clickandfun.web.app/sitemap.xml

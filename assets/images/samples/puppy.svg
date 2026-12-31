@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Minh hoạ chú cún đội mũ tiệc" width="480" height="360">
+  <rect width="480" height="360" fill="#FFE7F1"/>
+  <circle cx="240" cy="192" r="158" fill="#FFF3FA"/>
+  <!-- decorations -->
+  <g>
+    <path transform="translate(72 82) scale(0.85)" fill="#FFFFFF" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(414 66) scale(0.75)" fill="#FFD86B" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(60 258) scale(0.65)" fill="#FFD86B" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(424 262) scale(0.7)" fill="#FFFFFF" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <circle cx="112" cy="48" r="5" fill="#FF63C3" opacity="0.7"/>
+    <circle cx="390" cy="140" r="4.5" fill="#FF63C3" opacity="0.6"/>
+    <circle cx="42" cy="170" r="4.5" fill="#FFFFFF"/>
+    <circle cx="442" cy="186" r="5" fill="#FFFFFF"/>
+  </g>
+  <path transform="translate(100 138) scale(0.38)" fill="#FF63C3" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z"/>
+  <path transform="translate(384 120) scale(0.42)" fill="#FFFFFF" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z"/>
+
+  <!-- ears -->
+  <ellipse cx="148" cy="176" rx="30" ry="54" transform="rotate(-18 148 176)" fill="#C98B5E" stroke="#5C3618" stroke-width="5"/>
+  <ellipse cx="332" cy="176" rx="30" ry="54" transform="rotate(18 332 176)" fill="#C98B5E" stroke="#5C3618" stroke-width="5"/>
+  <!-- head -->
+  <ellipse cx="240" cy="186" rx="90" ry="80" fill="#FFF4EA" stroke="#5C3618" stroke-width="5"/>
+  <!-- patch -->
+  <ellipse cx="203" cy="170" rx="31" ry="35" fill="#EBC49F"/>
+  <!-- party hat -->
+  <path d="M208 110 L240 44 L272 110 Z" fill="#FF63C3" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="240" cy="40" r="11" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="230" cy="92" r="4" fill="#FFFFFF"/>
+  <circle cx="244" cy="78" r="4" fill="#FFD86B"/>
+  <circle cx="252" cy="98" r="4" fill="#FFFFFF"/>
+  <!-- eyes -->
+  <circle cx="204" cy="170" r="8" fill="#3A172B"/>
+  <circle cx="276" cy="170" r="8" fill="#3A172B"/>
+  <circle cx="201" cy="167" r="2.6" fill="#FFFFFF"/>
+  <circle cx="273" cy="167" r="2.6" fill="#FFFFFF"/>
+  <!-- blush -->
+  <ellipse cx="174" cy="204" rx="13" ry="7.5" fill="#FF9CCB" opacity="0.8"/>
+  <ellipse cx="306" cy="204" rx="13" ry="7.5" fill="#FF9CCB" opacity="0.8"/>
+  <!-- tongue -->
+  <rect x="226" y="216" width="28" height="34" rx="14" fill="#FF7FCB" stroke="#3A172B" stroke-width="4"/>
+  <path d="M240 226 L240 236" stroke="#E44C9F" stroke-width="3" stroke-linecap="round"/>
+  <!-- muzzle -->
+  <ellipse cx="240" cy="206" rx="16" ry="11" fill="#3A172B"/>
+  <ellipse cx="235" cy="202" rx="5" ry="2.6" fill="#FFFFFF" opacity="0.35"/>
+  <path d="M240 217 L240 228" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M240 226 Q228 242 214 228" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M240 226 Q252 242 266 228" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- bow tie -->
+  <path d="M212 280 L240 292 L212 304 Z" fill="#FF63C3" stroke="#5C3618" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M268 280 L240 292 L268 304 Z" fill="#FF63C3" stroke="#5C3618" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="240" cy="292" r="7" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+</svg>

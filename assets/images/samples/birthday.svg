@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Minh hoạ tiệc sinh nhật với bánh kem" width="480" height="360">
+  <rect width="480" height="360" fill="#FFEFD9"/>
+  <circle cx="240" cy="190" r="162" fill="#FFF8ED"/>
+  <!-- balloons -->
+  <path d="M334 104 Q330 140 348 186" fill="none" stroke="#5C3618" stroke-width="3" stroke-linecap="round"/>
+  <path d="M392 158 Q398 196 380 250" fill="none" stroke="#5C3618" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="334" cy="72" rx="27" ry="34" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <path d="M326 62 Q322 72 325 84" fill="none" stroke="#FFB6DD" stroke-width="4" stroke-linecap="round"/>
+  <path d="M328 106 L334 114 L340 106 Z" fill="#FFFFFF" stroke="#5C3618" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="392" cy="112" rx="32" ry="40" fill="#FF63C3" stroke="#5C3618" stroke-width="4"/>
+  <path d="M380 96 Q374 108 378 122" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M386 152 L392 162 L398 152 Z" fill="#FF63C3" stroke="#5C3618" stroke-width="3" stroke-linejoin="round"/>
+  <!-- confetti -->
+  <g>
+    <rect x="70" y="58" width="14" height="7" rx="3" fill="#FF63C3" transform="rotate(-24 77 61)"/>
+    <rect x="96" y="102" width="12" height="6" rx="3" fill="#FFD86B" transform="rotate(28 102 105)"/>
+    <rect x="52" y="128" width="11" height="6" rx="3" fill="#FFFFFF" transform="rotate(-12 57 131)"/>
+    <rect x="438" y="196" width="13" height="6" rx="3" fill="#FF63C3" transform="rotate(32 444 199)"/>
+    <circle cx="444" cy="66" r="5" fill="#FFD86B"/>
+    <circle cx="64" cy="222" r="5" fill="#FF63C3" opacity="0.7"/>
+    <circle cx="286" cy="52" r="5" fill="#FFFFFF"/>
+    <path transform="translate(430 270) scale(0.7)" fill="#FFFFFF" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(74 286) scale(0.65)" fill="#FFD86B" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+  </g>
+
+  <!-- character -->
+  <circle cx="114" cy="168" r="18" fill="#5C3618"/>
+  <circle cx="242" cy="168" r="18" fill="#5C3618"/>
+  <path d="M102 360 C102 298 132 260 178 253 C224 260 254 298 254 360 Z" fill="#FF9AD5" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M160 256 Q178 277 196 256" fill="none" stroke="#5C3618" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(178 302) scale(0.4)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FFFFFF"/>
+  <rect x="168" y="204" width="20" height="30" rx="8" fill="#FFE2D0" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="178" cy="158" r="50" fill="#FFE2D0" stroke="#5C3618" stroke-width="5"/>
+  <path d="M128 156 C124 104 230 100 228 154 C220 136 206 128 196 124 C186 138 166 140 150 132 C140 140 133 148 128 156 Z" fill="#5C3618"/>
+  <!-- party hat -->
+  <path d="M146 112 L178 42 L210 112 Z" fill="#FF63C3" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="178" cy="38" r="11" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="166" cy="88" r="4" fill="#FFFFFF"/>
+  <circle cx="181" cy="74" r="4" fill="#FFD86B"/>
+  <circle cx="190" cy="98" r="4" fill="#FFFFFF"/>
+  <!-- face -->
+  <path d="M152 160 Q160 150 168 160" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M188 160 Q196 150 204 160" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="143" cy="176" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <ellipse cx="213" cy="176" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <path d="M164 178 Q178 200 192 178 Z" fill="#5C3618" stroke="#5C3618" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170 190 Q178 183 186 190 Q178 198 170 190 Z" fill="#FF7FCB"/>
+
+  <!-- cake -->
+  <ellipse cx="318" cy="334" rx="84" ry="13" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <rect x="250" y="296" width="136" height="38" rx="10" fill="#FFE3F3" stroke="#5C3618" stroke-width="5"/>
+  <path transform="translate(276 308) scale(0.34)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <path transform="translate(318 308) scale(0.34)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FFD86B"/>
+  <path transform="translate(360 308) scale(0.34)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <rect x="272" y="266" width="92" height="42" rx="10" fill="#FFFFFF" stroke="#5C3618" stroke-width="5"/>
+  <path d="M272 282 q11.5 14 23 0 t23 0 t23 0 t23 0" fill="none" stroke="#FF9AD5" stroke-width="5" stroke-linecap="round"/>
+  <!-- candles -->
+  <rect x="292" y="228" width="8" height="40" rx="3" fill="#FF63C3" stroke="#5C3618" stroke-width="3"/>
+  <path d="M292 240 L300 234 M292 252 L300 246" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse cx="296" cy="216" rx="6" ry="10" fill="#FFB23E"/>
+  <ellipse cx="296" cy="218" rx="2.6" ry="5" fill="#FFF1B8"/>
+  <rect x="314" y="228" width="8" height="40" rx="3" fill="#FFFFFF" stroke="#5C3618" stroke-width="3"/>
+  <path d="M314 240 L322 234 M314 252 L322 246" stroke="#FF63C3" stroke-width="3"/>
+  <ellipse cx="318" cy="216" rx="6" ry="10" fill="#FFB23E"/>
+  <ellipse cx="318" cy="218" rx="2.6" ry="5" fill="#FFF1B8"/>
+  <rect x="336" y="228" width="8" height="40" rx="3" fill="#FF63C3" stroke="#5C3618" stroke-width="3"/>
+  <path d="M336 240 L344 234 M336 252 L344 246" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse cx="340" cy="216" rx="6" ry="10" fill="#FFB23E"/>
+  <ellipse cx="340" cy="218" rx="2.6" ry="5" fill="#FFF1B8"/>
+  <!-- little hearts rising -->
+  <path transform="translate(268 186) scale(0.3)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <path transform="translate(376 168) scale(0.36)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Minh hoạ cặp đôi chụp ảnh cưới" width="480" height="360">
+  <rect width="480" height="360" fill="#FFD6EA"/>
+  <circle cx="240" cy="188" r="158" fill="#FFE7F4"/>
+  <!-- decorations -->
+  <g fill="#FFFFFF">
+    <path transform="translate(66 76) scale(0.9)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(418 68) scale(0.8)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(52 258) scale(0.7)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(432 242) scale(0.75)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <circle cx="104" cy="44" r="5" opacity="0.8"/>
+    <circle cx="392" cy="128" r="4" opacity="0.8"/>
+    <circle cx="444" cy="170" r="5" opacity="0.7"/>
+    <circle cx="34" cy="180" r="4" opacity="0.8"/>
+  </g>
+  <path transform="translate(240 80) scale(0.9)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF5FBF" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  <path transform="translate(84 134) scale(0.42)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <path transform="translate(400 150) scale(0.45)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FFFFFF"/>
+
+  <!-- bride -->
+  <ellipse cx="180" cy="180" rx="62" ry="64" fill="#5C3618"/>
+  <circle cx="180" cy="102" r="23" fill="#5C3618"/>
+  <path d="M150 98 L180 112 L150 128 Z" fill="#FF5FBF" stroke="#FF5FBF" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M210 98 L180 112 L210 128 Z" fill="#FF5FBF" stroke="#FF5FBF" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="180" cy="112" r="6" fill="#FFD1EC"/>
+  <path d="M110 360 C110 300 138 264 180 258 C222 264 250 298 252 360 Z" fill="#FFFFFF" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M166 260 Q180 278 194 260" fill="none" stroke="#5C3618" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(180 300) scale(0.42)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <rect x="170" y="222" width="20" height="30" rx="8" fill="#FFE2D0" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="180" cy="180" r="47" fill="#FFE2D0" stroke="#5C3618" stroke-width="5"/>
+  <path d="M134 172 C136 130 222 126 227 170 C210 152 188 150 172 138 C162 156 150 164 134 172 Z" fill="#5C3618"/>
+  <circle cx="162" cy="186" r="5.5" fill="#3A172B"/>
+  <circle cx="198" cy="186" r="5.5" fill="#3A172B"/>
+  <circle cx="160" cy="184" r="1.8" fill="#FFFFFF"/>
+  <circle cx="196" cy="184" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="148" cy="200" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <ellipse cx="212" cy="200" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <path d="M168 202 Q180 214 192 202" fill="none" stroke="#3A172B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- groom -->
+  <path d="M234 360 C236 300 266 266 306 259 C346 266 376 300 380 360 Z" fill="#FF7FCB" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M288 261 L306 300 L324 261 Z" fill="#FFFFFF" stroke="#5C3618" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M289 278 L306 288 L289 298 Z" fill="#5C3618" stroke="#5C3618" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M323 278 L306 288 L323 298 Z" fill="#5C3618" stroke="#5C3618" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="306" cy="288" r="5" fill="#FFD86B" stroke="#5C3618" stroke-width="3"/>
+  <rect x="296" y="220" width="20" height="30" rx="8" fill="#FFE2D0" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="306" cy="176" r="47" fill="#FFE2D0" stroke="#5C3618" stroke-width="5"/>
+  <path d="M259 174 C254 112 358 110 353 168 C344 146 332 140 322 140 C312 128 294 132 286 146 C276 148 266 158 259 174 Z" fill="#3A172B"/>
+  <circle cx="288" cy="182" r="5.5" fill="#3A172B"/>
+  <circle cx="324" cy="182" r="5.5" fill="#3A172B"/>
+  <circle cx="286" cy="180" r="1.8" fill="#FFFFFF"/>
+  <circle cx="322" cy="180" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="274" cy="196" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <ellipse cx="338" cy="196" rx="9" ry="5.5" fill="#FF8FC6" opacity="0.8"/>
+  <path d="M294 198 Q306 210 318 198" fill="none" stroke="#3A172B" stroke-width="4" stroke-linecap="round"/>
+</svg>

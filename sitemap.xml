@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SEO: domain chính = clickandfun.web.app (clickandfun.pages.dev là bản sao cùng nội dung).
+     Khi mua domain riêng (VD: clickandfun.vn), thay toàn bộ https://clickandfun.web.app/
+     thành domain mới ở: sitemap.xml, robots.txt, canonical/og trong index.html, JSON-LD -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://clickandfun.web.app/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

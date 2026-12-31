@@ -1,0 +1,8 @@
+# Trang admin chứa mật khẩu đăng nhập — không xuất bản lên GitHub
+admin.html
+
+# Thư mục build & cache
+dist/
+.firebase/
+.wrangler/
+node_modules/

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Minh hoạ đôi bạn thân tạo dáng chụp ảnh" width="480" height="360">
+  <rect width="480" height="360" fill="#FFE0F0"/>
+  <circle cx="240" cy="188" r="160" fill="#FFEFF8"/>
+  <!-- decorations -->
+  <g>
+    <path transform="translate(56 70) scale(0.8)" fill="#FFFFFF" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(430 84) scale(0.85)" fill="#FFD86B" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(66 250) scale(0.6)" fill="#FFD86B" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(428 262) scale(0.7)" fill="#FFFFFF" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z"/>
+    <path transform="translate(240 34) scale(0.36)" fill="#FF63C3" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z"/>
+    <circle cx="104" cy="46" r="5" fill="#FF63C3" opacity="0.7"/>
+    <circle cx="386" cy="42" r="5" fill="#FFFFFF"/>
+    <circle cx="448" cy="180" r="5" fill="#FF63C3" opacity="0.6"/>
+    <circle cx="30" cy="160" r="4" fill="#FFFFFF"/>
+    <circle cx="96" cy="132" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- left friend -->
+  <ellipse cx="160" cy="166" rx="59" ry="60" fill="#5C3618"/>
+  <path d="M88 360 C88 302 118 266 160 259 C202 266 232 302 232 360 Z" fill="#FFFFFF" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M142 260 Q160 278 178 260" fill="none" stroke="#5C3618" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(160 306) scale(0.4)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+  <rect x="150" y="212" width="20" height="30" rx="8" fill="#FFE2D0" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="160" cy="166" r="46" fill="#FFE2D0" stroke="#5C3618" stroke-width="5"/>
+  <path d="M115 162 C112 118 208 116 206 158 C194 142 178 134 168 122 C158 140 138 146 124 146 C121 150 118 156 115 162 Z" fill="#5C3618"/>
+  <circle cx="142" cy="172" r="13" fill="#FFFFFF" fill-opacity="0.4" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="178" cy="172" r="13" fill="#FFFFFF" fill-opacity="0.4" stroke="#5C3618" stroke-width="4"/>
+  <path d="M155 172 L165 172 M129 170 L114 163 M191 170 L206 163" fill="none" stroke="#5C3618" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="142" cy="173" r="4" fill="#3A172B"/>
+  <circle cx="178" cy="173" r="4" fill="#3A172B"/>
+  <ellipse cx="126" cy="192" rx="8" ry="5" fill="#FF8FC6" opacity="0.8"/>
+  <ellipse cx="194" cy="192" rx="8" ry="5" fill="#FF8FC6" opacity="0.8"/>
+  <path d="M148 192 Q160 203 172 192" fill="none" stroke="#3A172B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- right friend -->
+  <path d="M258 196 C250 260 264 284 282 284 L354 284 C372 284 386 260 378 196 Z" fill="#3A172B"/>
+  <!-- bunny ears -->
+  <ellipse cx="288" cy="102" rx="13" ry="34" transform="rotate(-12 288 102)" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <ellipse cx="288" cy="104" rx="6" ry="21" transform="rotate(-12 288 104)" fill="#FFB6DD"/>
+  <ellipse cx="348" cy="102" rx="13" ry="34" transform="rotate(12 348 102)" fill="#FFFFFF" stroke="#5C3618" stroke-width="4"/>
+  <ellipse cx="348" cy="104" rx="6" ry="21" transform="rotate(12 348 104)" fill="#FFB6DD"/>
+  <path d="M244 360 C244 304 274 270 318 263 C362 270 392 304 392 360 Z" fill="#FF7FCB" stroke="#5C3618" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M300 264 Q318 281 336 264" fill="none" stroke="#5C3618" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(318 312) scale(0.4)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16Z" fill="#FFFFFF"/>
+  <rect x="308" y="220" width="20" height="30" rx="8" fill="#FFE2D0" stroke="#5C3618" stroke-width="4"/>
+  <circle cx="318" cy="174" r="47" fill="#FFE2D0" stroke="#5C3618" stroke-width="5"/>
+  <path d="M272 170 C270 124 366 122 365 168 C352 150 338 142 326 132 C312 148 294 152 282 154 C278 158 274 164 272 170 Z" fill="#3A172B"/>
+  <path d="M276 132 Q318 110 360 132" fill="none" stroke="#FF63C3" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="300" cy="180" r="5.5" fill="#3A172B"/>
+  <circle cx="298" cy="178" r="1.8" fill="#FFFFFF"/>
+  <path d="M326 180 Q334 171 342 180" fill="none" stroke="#3A172B" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="285" cy="194" rx="8" ry="5" fill="#FF8FC6" opacity="0.8"/>
+  <ellipse cx="350" cy="194" rx="8" ry="5" fill="#FF8FC6" opacity="0.8"/>
+  <path d="M302 194 Q318 214 334 194 Z" fill="#5C3618" stroke="#5C3618" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M310 204 Q318 198 326 204 Q318 212 310 204 Z" fill="#FF7FCB"/>
+
+  <!-- camera in front -->
+  <rect x="218" y="278" width="44" height="16" rx="6" fill="#FFFFFF" stroke="#5C3618" stroke-width="5"/>
+  <rect x="200" y="290" width="80" height="52" rx="11" fill="#FFFFFF" stroke="#5C3618" stroke-width="5"/>
+  <circle cx="218" cy="304" r="4.5" fill="#FFD86B" stroke="#5C3618" stroke-width="3"/>
+  <circle cx="240" cy="317" r="17" fill="#FFE3F3" stroke="#5C3618" stroke-width="5"/>
+  <path transform="translate(240 306) scale(0.3)" d="M0 10 C-16 -6 -34 6 -22 24 L0 42 L22 24 C34 6 16 -6 0 10Z" fill="#FF63C3"/>
+</svg>
