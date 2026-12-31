@@ -582,23 +582,33 @@
   }
 
   /* ---------- Telegram auto-send (tuỳ chọn, xem CLICKFUN_CONFIG.telegram) ----------
-     Chụp/tạo xong frame → gửi PNG về Telegram cho quản lý. Fire-and-forget:
-     lỗi mạng hay thiếu config đều im lặng, không ảnh hưởng người chụp. */
+     Chụp/tạo xong frame → gửi PNG về Telegram cho quản lý. Fire-and-forget có
+     retry: timeout 12s/lần, tối đa 3 lần — mạng chậm/chập chững vẫn tới nơi.
+     Lỗi cuối cùng thì im lặng, không ảnh hưởng người chụp. */
   var TG_FMT_LABEL = { strip: 'Dải 2×6 · 4 ảnh', single: 'Frame 4×6 · 1 ảnh', pair: 'Frame 4×6 · 2 ảnh' };
-  function maybeSendTelegram(blob) {
+  function tgSendTelegram(blob, caption, filename, attempt) {
     var cfg = window.CLICKFUN_CONFIG && window.CLICKFUN_CONFIG.telegram;
-    if (!cfg || !cfg.botToken || !cfg.chatId || !blob) return;
+    if (!cfg || !cfg.botToken || !cfg.chatId || !blob || attempt > 3) return;
+    var fd = new FormData();
+    fd.append('chat_id', String(cfg.chatId));
+    fd.append('photo', blob, filename || 'click-fun-photobooth.png');
+    fd.append('caption', caption.slice(0, 1024));
+    var ac = new AbortController();
+    var timer = setTimeout(function () { ac.abort(); }, 12000);
+    fetch('https://api.telegram.org/bot' + cfg.botToken + '/sendPhoto', { method: 'POST', body: fd, signal: ac.signal })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('telegram ' + r.status)); })
+      .then(function () { clearTimeout(timer); })
+      .catch(function () {
+        clearTimeout(timer);
+        tgSendTelegram(blob, caption, filename, attempt + 1); /* thử lại */
+      });
+  }
+  function maybeSendTelegram(blob) {
     var name = ((el.name && el.name.value) || '').trim();
     var caption = '📸 Click & Fun — ' + (TG_FMT_LABEL[state.format] || 'Photobooth') +
       (name ? ' · ' + name : '') +
       ' · ' + new Date().toLocaleString('vi-VN');
-    var fd = new FormData();
-    fd.append('chat_id', String(cfg.chatId));
-    fd.append('photo', blob, state.filename || 'click-fun-photobooth.png');
-    fd.append('caption', caption.slice(0, 1024));
-    fetch('https://api.telegram.org/bot' + cfg.botToken + '/sendPhoto', { method: 'POST', body: fd })
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('telegram ' + r.status)); })
-      .catch(function () { /* offline / sai token — bỏ qua */ });
+    tgSendTelegram(blob, caption, state.filename, 1);
   }
 
   async function finishFromShots() {
