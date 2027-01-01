@@ -1,6 +1,18 @@
 {
   "hosting": {
     "public": "dist",
-    "clean": true
+    "clean": true,
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://clickandfun.pages.dev/",
+        "type": 301
+      },
+      {
+        "source": "/index.html",
+        "destination": "https://clickandfun.pages.dev/",
+        "type": 301
+      }
+    ]
   }
 }
