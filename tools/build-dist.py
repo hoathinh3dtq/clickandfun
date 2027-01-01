@@ -10,7 +10,8 @@ DIST = os.path.join(SRC, 'dist')
 
 EXCLUDE_FILES = {'admin.html', 'README.md', 'firebase.json', '.firebaserc',
                  '.gitignore', '.nojekyll'}
-EXCLUDE_DIRS = {'tools', 'dist', '.git', 'node_modules', '__pycache__', '.pnpm-store'}
+EXCLUDE_DIRS = {'tools', 'dist', '.git', 'node_modules', '__pycache__', '.pnpm-store',
+                '.firebase', '.wrangler', 'reports'}
 
 
 def minify_css(css):
