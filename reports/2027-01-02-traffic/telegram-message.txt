@@ -1,0 +1,16 @@
+📊 CLICK & FUN — BÁO CÁO LƯU LƯỢNG TRUY CẬP (cả 2 domain gộp lại)
+Ngày: 02/01/2027 · Nguồn: Cloudflare analytics
+
+Ghi chú: clickandfun.web.app 301 redirect toàn bộ sang clickandfun.pages.dev → mọi khách (dù vào từ domain nào) đều được tính trong số liệu pages.dev. Data đã sạch: zone gophim.click đã xóa khỏi Cloudflare nên chỉ còn traffic clickandfun.
+
+Số liệu theo ngày (UTC):
+• 31/12/2026: 2.316 requests — 159 khách — 479 page views — ~32,5 MB
+• 01/01/2027: 3.905 requests — 109 khách — 526 page views — ~44,1 MB
+• 02/01/2027 (đến 13:42 UTC): 276 requests — 41 khách — 29 page views — ~2,9 MB
+
+Tổng 3 ngày: 6.497 requests · 1.034 page views · ~79,6 MB
+
+Nhận xét:
+- Traffic đỉnh nhất ngày 01/01 (3.905 requests) — cao điểm lễ + sau khi bản SEO upgrade lên live.
+- Đếm page views bắt đầu từ 31/12 (trùng lúc SEO upgrade deploy).
+- Ảnh photobooth vẫn tự động gửi về kênh này từng khung khi chụp — đã hoạt động, không cần làm gì thêm.
