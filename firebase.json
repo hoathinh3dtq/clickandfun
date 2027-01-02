@@ -1,6 +1,228 @@
 {
   "hosting": {
     "public": "dist",
-    "clean": true
+    "clean": true,
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://clickandfun.pages.dev/",
+        "type": 301
+      },
+      {
+        "source": "/index.html",
+        "destination": "https://clickandfun.pages.dev/",
+        "type": 301
+      },
+      {
+        "source": "/bang-gia",
+        "destination": "https://clickandfun.pages.dev/bang-gia/",
+        "type": 301
+      },
+      {
+        "source": "/bang-gia/",
+        "destination": "https://clickandfun.pages.dev/bang-gia/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu",
+        "destination": "https://clickandfun.pages.dev/dich-vu/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-dam-cuoi",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-dam-cuoi/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-dam-cuoi/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-dam-cuoi/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-an-hoi",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-an-hoi/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-an-hoi/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-an-hoi/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-sinh-nhat",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-sinh-nhat/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-sinh-nhat/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-sinh-nhat/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-year-end-party",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-year-end-party/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-year-end-party/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-year-end-party/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-khai-truong",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-khai-truong/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-khai-truong/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-khai-truong/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-su-kien",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-su-kien/",
+        "type": 301
+      },
+      {
+        "source": "/dich-vu/photobooth-su-kien/",
+        "destination": "https://clickandfun.pages.dev/dich-vu/photobooth-su-kien/",
+        "type": 301
+      },
+      {
+        "source": "/gioi-thieu",
+        "destination": "https://clickandfun.pages.dev/gioi-thieu/",
+        "type": 301
+      },
+      {
+        "source": "/gioi-thieu/",
+        "destination": "https://clickandfun.pages.dev/gioi-thieu/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/ninh-binh",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/ninh-binh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/ninh-binh/",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/ninh-binh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/nam-dinh",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/nam-dinh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/nam-dinh/",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/nam-dinh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/thai-binh",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/thai-binh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/thai-binh/",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/thai-binh/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/ha-nam",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/ha-nam/",
+        "type": 301
+      },
+      {
+        "source": "/khu-vuc/ha-nam/",
+        "destination": "https://clickandfun.pages.dev/khu-vuc/ha-nam/",
+        "type": 301
+      },
+      {
+        "source": "/lien-he",
+        "destination": "https://clickandfun.pages.dev/lien-he/",
+        "type": 301
+      },
+      {
+        "source": "/lien-he/",
+        "destination": "https://clickandfun.pages.dev/lien-he/",
+        "type": 301
+      },
+      {
+        "source": "/thu-vien",
+        "destination": "https://clickandfun.pages.dev/thu-vien/",
+        "type": 301
+      },
+      {
+        "source": "/thu-vien/",
+        "destination": "https://clickandfun.pages.dev/thu-vien/",
+        "type": 301
+      },
+      {
+        "source": "/thu-vien/khung-anh",
+        "destination": "https://clickandfun.pages.dev/thu-vien/khung-anh/",
+        "type": 301
+      },
+      {
+        "source": "/thu-vien/khung-anh/",
+        "destination": "https://clickandfun.pages.dev/thu-vien/khung-anh/",
+        "type": 301
+      },
+      {
+        "source": "/blog",
+        "destination": "https://clickandfun.pages.dev/blog/",
+        "type": 301
+      },
+      {
+        "source": "/blog/",
+        "destination": "https://clickandfun.pages.dev/blog/",
+        "type": 301
+      },
+      {
+        "source": "/blog/bang-gia-thue-photobooth",
+        "destination": "https://clickandfun.pages.dev/blog/bang-gia-thue-photobooth/",
+        "type": 301
+      },
+      {
+        "source": "/blog/bang-gia-thue-photobooth/",
+        "destination": "https://clickandfun.pages.dev/blog/bang-gia-thue-photobooth/",
+        "type": 301
+      },
+      {
+        "source": "/blog/chuan-bi-photobooth-dam-cuoi-an-hoi",
+        "destination": "https://clickandfun.pages.dev/blog/chuan-bi-photobooth-dam-cuoi-an-hoi/",
+        "type": 301
+      },
+      {
+        "source": "/blog/chuan-bi-photobooth-dam-cuoi-an-hoi/",
+        "destination": "https://clickandfun.pages.dev/blog/chuan-bi-photobooth-dam-cuoi-an-hoi/",
+        "type": 301
+      },
+      {
+        "source": "/blog/photobooth-2x6-hay-4x6",
+        "destination": "https://clickandfun.pages.dev/blog/photobooth-2x6-hay-4x6/",
+        "type": 301
+      },
+      {
+        "source": "/blog/photobooth-2x6-hay-4x6/",
+        "destination": "https://clickandfun.pages.dev/blog/photobooth-2x6-hay-4x6/",
+        "type": 301
+      }
+    ]
   }
 }
