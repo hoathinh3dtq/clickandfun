@@ -1,0 +1,14 @@
+📊 CLICK & FUN — UPDATE LƯU LƯỢNG (02/01/2027, 14:10 UTC)
+
+✅ ĐÃ XÁC NHẬN SẠCH: gophim.click không còn trỏ qua Cloudflare nữa → không còn traffic mới lẫn vào. Số liệu tài khoản giờ là 100% clickandfun.
+
+🌐 Site chạy bình thường:
+• clickandfun.pages.dev → HTTP 200
+• clickandfun.web.app → 301 redirect sang pages.dev (khách 2 domain đều được tính ở đây)
+
+📈 Số liệu mới nhất (nhóm dữ liệu ngày — khớp dashboard):
+• 31/12/2026: 2.316 requests — 159 khách — 479 page views
+• 01/01/2027: 3.905 requests — 109 khách — 526 page views
+• 02/01/2027 (đến 14:10 UTC): 307 requests — 42 khách — 31 page views
+
+(Báo cáo đầy đủ đã gửi lúc 13:45 — tin #48. Đây là bản cập nhật số 2/1 + xác nhận gophim đã tách hẳn.)
