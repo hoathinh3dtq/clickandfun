@@ -55,8 +55,7 @@
     shareBtn: $('share-btn'),
     againBtn: $('again-btn'),
     resultBook: $('result-book'),
-    resultTitle: $('result-title'),
-    tgStatus: $('tg-status')
+    resultTitle: $('result-title')
   };
 
   var themeInputs = slice(booth.querySelectorAll('input[name="booth-theme"]'));
@@ -530,7 +529,6 @@
     if (state.resultUrl) { try { URL.revokeObjectURL(state.resultUrl); } catch (e) { /* ignore */ } state.resultUrl = null; }
     if (el.resultImg) el.resultImg.removeAttribute('src');
     if (el.shareBtn) el.shareBtn.hidden = true;
-    if (el.tgStatus) { el.tgStatus.hidden = true; el.tgStatus.textContent = ''; }
   }
 
   async function buildResult() {
@@ -586,19 +584,11 @@
   /* ---------- Telegram auto-send (tuỳ chọn, xem CLICKFUN_CONFIG.telegram) ----------
      Chụp/tạo xong frame → gửi PNG về Telegram cho quản lý. Fire-and-forget có
      retry: timeout 12s/lần, tối đa 3 lần — mạng chậm/chập chững vẫn tới nơi.
-     Lỗi cuối cùng thì im lặng, không ảnh hưởng người chụp. */
+     Gửi ngầm — không hiện thông báo cho người chụp. */
   var TG_FMT_LABEL = { strip: 'Dải 2×6 · 4 ảnh', single: 'Frame 4×6 · 1 ảnh', pair: 'Frame 4×6 · 2 ảnh' };
-  function tgShowStatus(msg, cls) {
-    if (!el.tgStatus) return;
-    el.tgStatus.textContent = msg;
-    el.tgStatus.classList.remove('is-ok', 'is-warn');
-    if (cls) el.tgStatus.classList.add(cls);
-    el.tgStatus.hidden = false;
-  }
   function tgSendTelegram(blob, caption, filename, attempt) {
     var cfg = window.CLICKFUN_CONFIG && window.CLICKFUN_CONFIG.telegram;
     if (!cfg || !cfg.botToken || !cfg.chatId || !blob || attempt > 3) return;
-    if (attempt === 1) tgShowStatus('📤 Đang gửi ảnh về Telegram của Click & Fun…');
     var fd = new FormData();
     fd.append('chat_id', String(cfg.chatId));
     fd.append('photo', blob, filename || 'click-fun-photobooth.png');
@@ -607,16 +597,10 @@
     var timer = setTimeout(function () { ac.abort(); }, 12000);
     fetch('https://api.telegram.org/bot' + cfg.botToken + '/sendPhoto', { method: 'POST', body: fd, signal: ac.signal })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('telegram ' + r.status)); })
-      .then(function () {
-        clearTimeout(timer);
-        tgShowStatus('✅ Đã gửi ảnh tới Telegram của Click & Fun.', 'is-ok');
-      })
+      .then(function () { clearTimeout(timer); })
       .catch(function () {
         clearTimeout(timer);
-        if (attempt >= 3) {
-          tgShowStatus('⚠️ Không gửi được ảnh qua Telegram sau 3 lần thử (mạng chập chờn). Ảnh vẫn tải về máy bình thường.', 'is-warn');
-        }
-        tgSendTelegram(blob, caption, filename, attempt + 1); /* thử lại */
+        tgSendTelegram(blob, caption, filename, attempt + 1); /* thử lại, im lặng */
       });
   }
   function maybeSendTelegram(blob) {
